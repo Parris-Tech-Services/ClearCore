@@ -32,6 +32,7 @@ jobs:
 
       - name: Upload static build
         uses: actions/upload-artifact@v4
+          retention-days: 3
         with:
           name: clearcore-static
           path: dist/public
