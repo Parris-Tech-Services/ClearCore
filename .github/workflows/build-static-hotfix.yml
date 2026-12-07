@@ -33,6 +33,7 @@ jobs:
       - name: Upload static build
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: clearcore-static
           path: dist/public
           if-no-files-found: error
